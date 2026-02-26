@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env
+jar_break_export/
+raw_conversations/
+context_profiles/
+*.db

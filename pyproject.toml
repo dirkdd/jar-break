@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "jar-break"
+version = "0.1.0"
+description = "Export your Claude conversations by borrowing the desktop app's cookies"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "curl_cffi>=0.7",
+    "pycryptodome>=3.20",
+    "pywin32>=306",
+]
+
+[project.optional-dependencies]
+extract = ["anthropic>=0.40"]
+
+[project.scripts]
+jar-break = "jar_break.cli:main"
